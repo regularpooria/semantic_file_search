@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+semantic_spotlight_qt.py
+setup.py
+utils.py
+semantic_file_search.egg-info/PKG-INFO
+semantic_file_search.egg-info/SOURCES.txt
+semantic_file_search.egg-info/dependency_links.txt
+semantic_file_search.egg-info/entry_points.txt
+semantic_file_search.egg-info/requires.txt
+semantic_file_search.egg-info/top_level.txt

@@ -1,0 +1,2 @@
+semantic_spotlight_qt
+utils

@@ -1,0 +1,2 @@
+[console_scripts]
+semantic-file-search = semantic_spotlight_qt:main

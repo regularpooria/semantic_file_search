@@ -1,0 +1,44 @@
+Metadata-Version: 2.4
+Name: semantic-file-search
+Version: 0.1.0
+Summary: Desktop semantic file search app with Qt UI
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.26
+Requires-Dist: sqlite-vec>=0.1.6
+Requires-Dist: tqdm>=4.66
+Requires-Dist: pillow>=10.0
+Requires-Dist: PyPDF2>=3.0.1
+Requires-Dist: python-docx>=1.1.0
+Requires-Dist: python-pptx>=0.6.23
+Requires-Dist: odfpy>=1.4.1
+Requires-Dist: sentence-transformers>=3.0.0
+Requires-Dist: PySide6>=6.7.0
+Provides-Extra: qt-pyqt6
+Requires-Dist: PyQt6>=6.7.0; extra == "qt-pyqt6"
+
+# Semantic File Search
+
+A Qt desktop app for semantic search across local files.
+
+## Quick Start
+
+### Linux
+
+```bash
+bash scripts/run_linux.sh
+```
+
+### macOS
+
+```bash
+bash scripts/run_macos.sh
+```
+
+### Windows (PowerShell)
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\run_windows.ps1
+```
+
+These scripts create `.venv`, install dependencies from `requirements.txt`, and run the app.

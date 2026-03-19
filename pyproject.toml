@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-file-search"
+version = "0.1.0"
+description = "Desktop semantic file search app with Qt UI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "sqlite-vec>=0.1.6",
+  "tqdm>=4.66",
+  "pillow>=10.0",
+  "PyPDF2>=3.0.1",
+  "python-docx>=1.1.0",
+  "python-pptx>=0.6.23",
+  "odfpy>=1.4.1",
+  "sentence-transformers>=3.0.0",
+  "PySide6>=6.7.0",
+]
+
+[project.optional-dependencies]
+qt-pyqt6 = ["PyQt6>=6.7.0"]
+
+[project.scripts]
+semantic-file-search = "semantic_spotlight_qt:main"
+
+[tool.setuptools]
+py-modules = ["semantic_spotlight_qt", "utils"]
