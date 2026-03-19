@@ -48,6 +48,21 @@ bash scripts/run_linux.sh
 bash scripts/run_macos.sh
 ```
 
+The first run also creates a Desktop launcher:
+
+- `~/Desktop/Semantic File Search.command`
+
+Optional keyboard shortcut on macOS:
+
+1. Open `Shortcuts` and create a new shortcut (for example, `Launch Semantic File Search`).
+2. Add a `Run Shell Script` action with:
+
+```bash
+bash "$HOME/Desktop/Semantic File Search.command"
+```
+
+3. Open `System Settings` -> `Keyboard` -> `Keyboard Shortcuts` -> `Services` (or `App Shortcuts` depending on macOS version) and assign a key combination to that shortcut.
+
 ### Windows (PowerShell)
 
 ```powershell
